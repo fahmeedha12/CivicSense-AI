@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #142238;
+  background: #f5f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #102039;
+  --navy: #0b1930;
+  --teal: #0d9488;
+  --teal-bright: #14b8a6;
+  --line: #e4eaf2;
+  --muted: #64748b;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { margin: 0; min-width: 320px; min-height: 100vh; background: #f5f8fc; color: var(--ink); }
+  h1, h2, h3, h4, .font-display { font-family: 'Manrope', 'DM Sans', sans-serif; letter-spacing: -0.025em; }
+  button, input, textarea, select { font: inherit; }
+  button { cursor: pointer; }
+  ::selection { background: #99f6e4; color: #0b1930; }
+}
+
+/* Shared premium visual language */
+#root { min-height: 100vh; }
+.leaflet-container { font-family: 'DM Sans', sans-serif; z-index: 1; }
+.leaflet-popup-content-wrapper { border-radius: 12px; box-shadow: 0 12px 30px rgba(15, 23, 42, .16); }
+
+/* Cards used throughout all three portals */
+main .bg-white.rounded-2xl,
+main .bg-white.rounded-xl,
+main .bg-white.rounded-lg {
+  border-color: #e5ebf3;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, .025), 0 12px 28px rgba(15, 23, 42, .035);
+}
+main .bg-white.rounded-2xl:hover { border-color: #cbd8e6; }
+main input, main textarea, main select,
+form input, form textarea, form select {
+  border-color: #dbe3ed;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #17263d;
+  outline: none;
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+main input:focus, main textarea:focus, main select:focus,
+form input:focus, form textarea:focus, form select:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, .12);
+}
+main button, form button { transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease, border-color .16s ease; }
+main button:hover, form button:hover { transform: translateY(-1px); }
+main table { border-collapse: separate; border-spacing: 0; }
+main th { letter-spacing: .035em; text-transform: uppercase; font-size: 10px; }
+main td, main th { white-space: nowrap; }
+
+/* Landing page */
+.landing-shell { background: #f7f9fc; }
+.landing-shell section { scroll-margin-top: 84px; }
+.landing-shell .hero-glow { background: radial-gradient(ellipse at 78% 30%, rgba(20,184,166,.18), transparent 44%), #0B1930; }
+
+/* Application shell */
+.app-shell { min-height: 100vh; background: #f5f8fc; }
+.app-sidebar { background: linear-gradient(180deg, #0b1930 0%, #10233e 100%); box-shadow: 8px 0 28px rgba(15, 23, 42, .055); }
+.app-sidebar nav button { border: 1px solid transparent; }
+.app-sidebar nav button[aria-current='page'], .app-sidebar nav button.active { background: rgba(20,184,166,.12); border-color: rgba(45,212,191,.22); color: #5eead4; }
+.app-topbar { background: rgba(255,255,255,.94); backdrop-filter: blur(14px); }
+.app-content { width: 100%; max-width: 1600px; margin: 0 auto; }
+
+/* Better chart/tooltips and scrollbars */
+.recharts-default-tooltip { border: 1px solid #e2e8f0 !important; border-radius: 12px !important; box-shadow: 0 12px 30px rgba(15,23,42,.1) !important; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 20px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+@media (max-width: 1023px) {
+  .app-sidebar { position: relative; }
+  .app-sidebar nav { scrollbar-width: thin; }
+}
+@media (max-width: 640px) {
+  main { padding: 16px !important; }
+  main .grid.grid-cols-2 { grid-template-columns: 1fr 1fr; }
+  main .text-2xl { font-size: 1.35rem; }
+}

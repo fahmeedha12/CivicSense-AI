@@ -1,0 +1,146 @@
+{
+  "brand": "CivicSense AI",
+  "tagline": "From Complaint Closure to Verified Resolution.",
+  "nav": {
+    "innovations": "Capabilities",
+    "howItWorks": "How It Works",
+    "evidence": "Evidence Audit",
+    "impact": "Impact",
+    "signIn": "Portal Sign In",
+    "officerLogin": "Officer Login",
+    "reportIssue": "Report a Problem",
+    "explorePlatform": "Explore the Platform",
+    "publicLanding": "Public Landing Page",
+    "signOut": "Sign Out",
+    "language": "Language"
+  },
+  "hero": {
+    "badge": "AI-Powered Civic Resolution Verification",
+    "title1": "Your Voice.",
+    "title2": "Verified Action.",
+    "subtitle": "An intelligent civic governance platform that transforms public complaints into transparent, evidence-backed resolutions. A complaint is never truly resolved merely by changing its status to Closed.",
+    "ctaReport": "Report a Problem",
+    "ctaExplore": "Explore the Platform",
+    "ctaOfficer": "Officer Login"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "register": "Create Account",
+    "fullName": "Full Name",
+    "emailOrMobile": "Email or Mobile Number",
+    "email": "Email Address",
+    "mobile": "Mobile Number (Optional)",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "preferredLanguage": "Preferred Language",
+    "locationOptional": "Ward / Neighborhood (Optional)",
+    "forgotPassword": "Forgot password?",
+    "resetTitle": "Reset Password (Prototype)",
+    "resetSend": "Send Reset Link",
+    "role": "Account Role",
+    "demoAccess": "Demo Accounts (Clearly Labelled)",
+    "demoHint": "Click any demo account below or register with your own name."
+  },
+  "roles": {
+    "citizen": "Citizen Portal",
+    "officer": "Municipal Officer",
+    "admin": "Super Admin"
+  },
+  "citizen": {
+    "welcome": "Welcome, {{name}}",
+    "portalTitle": "Citizen Trust & Reporting Portal",
+    "portalSubtitle": "Submit complaints, track real-time resolution, and verify municipal repairs.",
+    "tabs": {
+      "dashboard": "Dashboard",
+      "submit": "Submit Complaint",
+      "my": "My Complaints",
+      "community": "Community Verify",
+      "notifications": "Notifications"
+    },
+    "stats": {
+      "total": "Total Submitted",
+      "pending": "Pending",
+      "underReview": "Under Review",
+      "resolved": "Verified Resolved",
+      "disputed": "Disputed"
+    },
+    "form": {
+      "title": "Submit a Civic Complaint",
+      "complaintTitle": "Complaint Title",
+      "description": "Detailed Description",
+      "category": "Category / Department",
+      "autoDetect": "Auto-detect via AI",
+      "lat": "Latitude",
+      "lng": "Longitude",
+      "context": "Location Context",
+      "detectGps": "Detect GPS",
+      "mapHint": "Click anywhere on the map below to pick the exact issue location.",
+      "uploadPhotos": "Upload Photos (Multiple)",
+      "voiceDemo": "Voice Input (Prototype)",
+      "runAi": "Run AI Analysis & Duplicate Check",
+      "submitBtn": "Submit Complaint",
+      "noPhoto": "No photo evidence submitted"
+    },
+    "verify": {
+      "prompt": "Your complaint has been marked as resolved. Is the problem actually fixed?",
+      "confirmFixed": "Confirm Fixed",
+      "reportNotFixed": "Report Not Fixed",
+      "explainPlaceholder": "Explain what remains unresolved...",
+      "cannotVerify": "Cannot Verify"
+    }
+  },
+  "officer": {
+    "portalTitle": "Municipal Officer Command Centre",
+    "portalSubtitle": "Filter assigned complaints, upload repair photos/videos, review OpenCV audits, and resolve disputes.",
+    "tabs": {
+      "all": "All Complaints",
+      "critical": "Critical Alerts",
+      "review": "Manual Review",
+      "disputes": "Disputed Closures",
+      "recurring": "Recurring Issues"
+    },
+    "searchPlaceholder": "Search by ID, title, or description...",
+    "acceptWork": "Accept & Mark In Progress",
+    "reclassify": "Correct AI Classification",
+    "uploadAfter": "Select Repair Photo",
+    "runOpenCv": "Run OpenCV Verification",
+    "uploadVideo": "Upload Geo-Fenced Video",
+    "manualReview": "Human Manual Review & Override"
+  },
+  "admin": {
+    "portalTitle": "Super Admin Municipal Intelligence",
+    "portalSubtitle": "City-wide GIS heatmaps, department performance, fair contractor analytics, and escalations.",
+    "tabs": {
+      "overview": "Analytics Overview",
+      "gis": "GIS Ward Map",
+      "contractors": "Contractor Analytics",
+      "escalations": "Escalation Centre",
+      "audit": "Audit Logs"
+    },
+    "demoNotice": "DEMO DATA — Illustrative municipal metrics alongside live submissions"
+  },
+  "categories": {
+    "Road damage and potholes": "Road damage and potholes",
+    "Water supply and leakage": "Water supply and leakage",
+    "Electricity and streetlights": "Electricity and streetlights",
+    "Garbage and sanitation": "Garbage and sanitation",
+    "Drainage and sewage": "Drainage and sewage",
+    "Public infrastructure": "Public infrastructure",
+    "Street safety": "Street safety",
+    "Other civic issues": "Other civic issues"
+  },
+  "statuses": {
+    "SUBMITTED": "Submitted",
+    "AI_ANALYSED": "AI Analysed",
+    "ASSIGNED": "Assigned",
+    "IN_PROGRESS": "In Progress",
+    "EVIDENCE_SUBMITTED": "Repair Evidence Submitted",
+    "MANUAL_REVIEW": "Awaiting Human Review",
+    "PENDING_CITIZEN_VERIFICATION": "Awaiting Verification",
+    "CITIZEN_VERIFIED": "Verified Resolved",
+    "DISPUTED": "Disputed",
+    "ESCALATED": "Escalated",
+    "REOPENED": "Reopened",
+    "REJECTED": "Rejected"
+  }
+}
